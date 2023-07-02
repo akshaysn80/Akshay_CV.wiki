@@ -821,3 +821,79 @@ Acted as a servant leader, and agile coach, SCRUM Manager, SPOC for Jira & SCRUM
 •	Implemented IEC62304 medical device software development processes and implementing QMS (ISO13485) requirements in the projects. 
 •	Steer headed product (software) quality metrics and non-compliances, improvements and innovations in product, processes and services.
 
+Tools used- JIRA, and Bug tracking system (TestTrack) and Code Review Tool (Code Collaborator), Static Code Analyzer (PRQA), Vector Cast Unit Testing, MasterControl etc used for product software development, Python scripting for automating data collection and metrics analysis.  
+JIRA Administration & other tools administration- administered JIRA (Core and Software), Confluence, data backups and scheduled jobs. JIRA projects, workflows, screens, fields, schemes and reporting and users setting and permissions, SCRUM Boards and Dashboards. 
+
+Project1: PMO @Capgemini from May2013 to Apr2015 for P&ES Group  “From May2013 till Apr 2015” 
+Medical Devices Design & Development Business Unit
+
+ Delivered value by 
+•	Identifying Risky projects based on key KPI 
+•	Conducting project reviews and identifying Risky projects for Accounts 
+•	Educating, coaching, mentoring and driving essential KPIs and coaching in metrics implementation
+•	Assisting for adherence to the project management practices, scrum principles, Regulatory requirements and organizational level compliances
+•	Training and educating project teams on metrics driven project management
+•	Sharing and implementing best practices across group
+ As a PMO Specialist he has focused on driving quality improvements and program government demands, delivery compliance, and supported Financial and Resource Management activities during the program life cycle.  Facilitated and conducted project review & improvements across the business unit. 
+
+At org level, assisted in alignment of business units, accounts and projects and helping in driving transformation, training compliance, filling in the gaps etc. 
+
+***
+
+
+***
+
+**Cybage from Dec2011- May2013**
+
+**Project1: Process Manager and CMMI High Maturity Processes implementation  “From Dec2011 till May2013” **
+CMMI Level 5 across Pune location projects for appraisal 
+Drive CMMI High Maturity process area implemention: Organizational Process Performance and Quantitative Project Management, SEPG. Key Roles and responsibilities: 
+•	To create, update and analyze Process performance baselines to bring improvement
+•	To guide and mentor the SQA team members for CMMI implementation
+•	To train project managers and other group members on CMMI model implementation
+•	To drive process compliance in projects and find QMS implementation gaps
+•	To guide projects in implementation of prediction models, SPC and process innovations 
+•	To drive SEPG group activities and drive process improvements and to improve QMS Process asset library document 
+
+Designed and developed a sustainable process audit framework using MS TFS for end to end process review, process and work product audits, reporting and tracking. 
+
+
+***
+
+**L&T Infotech from Dec2006- Nov2011**
+
+**Project2: SQA (onsite)            “From Mar 2009- Sep2010” **
+Major Mobile Manufacturing company in Japan
+SQA and PMO Activities for Mobile Product Platform and Application Software:
+•	SW KPI definition and project status tracking against each KPI. 
+•	Project metrics framework development based on data driven queries from defect database, excel based templates, preparing project status report and standard format.
+•	Return Rate analysis: Quantitative estimations
+•	Data mining/ data analysis using various in-house, commercial data analysis, data mining tools for defects data, Coverity, crash and MTBC data, Returns data and its analysis using Qlikview
+
+
+***
+**Project1: Quality Leader (QL)(offshore)               “From Dec 2006- Nov2011”(Excluding Onsite period) **
+
+Insurance Business Unit- Software development, Maintenance and Testing projects
+
+Some of the regular activities were: 
+•	Preparing Quality Planner, Conducting Process Audits & Work Product Audits. Report audit findings, calculating process compliance, their closure. Follow up on corrective actions and suggesting the improvements in the project. Intermediate review of the processes, practices. 
+•	To implement the CMMI level 5, SAS70, ISO9001, ISO27001 processes in projects. Ensuring Process compliance in the projects, escalation if required. To help project in estimation, metrics, using best practices, and giving project closure data back to organizational repository. 
+Some of the Improvements done in the projects 
+•	Implemented Statistical process control and project metrics base lining and predictions Prepared metrics action plan (MAP) and template for Independent Testing Project projects, Release based projects and Maintenance projects
+•	Process/ artifacts/ templates improvement - Prepared and updated Excel, Word based templates for capturing data and building Organizational process assets and its improvements 
+•	Actively participated in SEPG activities such as various QMS testing and roles specific QMS Trainings, Training coordination, suggestion verification etc.
+•	Implemented Taguchi system (Orthogonal test cases) concepts in one of the account for reducing number of test cases successfully 
+•	Improvement Results in testing: increased productivity and early defect detection. 
+
+Other and Responsibilities in the previous organizations
+•	CMMI SCAMPI A/ SCAMPI B: – ATM (Assessment Team Member):
+Akshay has acted as ATM in SCAMPI A & SCAMPI B, for CMMI level 5 assessment. Received ATM Team member Training form KPMG. Lead Assessor (LA): Mr. Kamlesh Kothari KPMG, for CMMI level 5. 
+•	Involved as Core team member in ISO27001 certification:As a part of IT security Task Force, implemented IT security controls in the organization by conducting Internal IT security audits. 
+•	Implemented Taguchi system (Orthogonal test cases) concepts in one of the account for reducing number of test cases successfully: Improved productivity and early defect detection rate. 
+
+
+****Personal Information****
+Nationality: Indian & Language: English, Hindi, Marathi
+Permanent Address: Pune 412101 (INDIA)
+Alternative email id: [akshay.naigaonkar@gmail.com](mailto:akshay.naigaonkar@gmail.com) ,
